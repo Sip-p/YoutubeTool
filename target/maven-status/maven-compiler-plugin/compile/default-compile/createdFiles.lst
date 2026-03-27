@@ -1,0 +1,10 @@
+com\YouTubeTools\Controller\ThumbnailController.class
+com\YouTubeTools\Model\SearchVideo.class
+com\YouTubeTools\Controller\PageController.class
+com\YouTubeTools\Service\ThumbnailService.class
+com\YouTubeTools\Model\Video$VideoBuilder.class
+com\YouTubeTools\Model\Video.class
+com\YouTubeTools\YouTubeToolsApplication.class
+com\YouTubeTools\Service\YouTubeService.class
+com\YouTubeTools\Controller\YouTubeTagsController.class
+com\YouTubeTools\Model\SearchVideo$SearchVideoBuilder.class
